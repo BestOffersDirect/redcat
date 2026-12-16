@@ -24,6 +24,7 @@ The library lives **outside** the skill folder on purpose: agents read one skill
 - Over 100+ targets pwned (including Fortune 500), **where artex failed**.
 - **Hardened scope disciplene**. Really.
 - Truly model-agnostic. Skills that **expands model own knowledge, but never limits it**.
+- **Zero over-engineering**. Only ledger & skill-router are scripted.
 - **Installs missing tools on the fly**, cuz 100+ of them will be used.
 - Works almost like a human, **googling what the model doesn't know** (new vulns, unknown behaviors).
 - **Component deep-dive skill**. RedCat will identify, find, download, decrypt, and pwn IoT firmware (if find any exposed) by its own to break into a target.
