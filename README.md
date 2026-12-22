@@ -6,6 +6,8 @@
 
 **A hypothesis-driven red-team plugin (pentest harness) for AI agents. For authorized security testing only.**
 
+> Every pentest harness has its own skill library. But RedCat is a skill library that has its own harness.
+
 Most pentest skills are pipelines: recon-> scan -> exploit -> report. If a step fails, they just move on. This plugin works like a human tester instead: every observation becomes a **hypothesis**, every hypothesis is **proved or disproved with evidence**, and a failure sends you *back*, not forward. A machine-checked ledger keeps the whole engagement honest.
 
 It combines three parts:
@@ -13,8 +15,6 @@ It combines three parts:
 - **Brain - Black-cat methodology.** One-time authorization gate, an attack state machine with backward edges (`RECON <-> ENUMERATE <-> VALIDATE -> EXPLOIT -> POST-EXPLOIT -> REPORT`), an append-only case ledger, and a machine exit gate: you cannot write the final report until every confirmed finding has observation + reproduction + impact evidence (`verify --report`).
 - **Bookkeeping - deterministic routing and gates.** A router script picks the right technique file from your task text, an entry gate blocks all action until scope is locked, and a CI script proves the whole index is coherent.
 - **Content - a library of 1687 curated skills.** Collected from 112 upstream GitHub repos plus local RedCat skills, scored one by one, best-per-topic, duplicates removed. Covers the full kill chain: recon, web, AD, cloud, database, reversing, evasion, privesc, lateral movement, C2/exfil, wireless/IoT/hardware, web3, crypto, AI/LLM, exploit development, reporting.
-
-The library lives **outside** the skill folder on purpose: agents read one skill file only when the router names it. Nothing is auto-loaded into context.
 
 ## Why RedCat
 
