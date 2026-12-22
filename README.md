@@ -1,3 +1,5 @@
+<img width="2048" height="768" alt="image" src="https://github.com/user-attachments/assets/1d0dfc52-4f77-4f30-ae16-208e7efa22ae" />
+
 # RedCat. Use when ARTEX is failing.
 
 <img src="https://img.shields.io/badge/exploit.in-community-orange"> <img src="https://img.shields.io/badge/Language-python-blue"> <img src="https://img.shields.io/badge/code_quality-%E2%AD%90%E2%AD%90%E2%AD%90%E2%AD%90%E2%AD%90-green"> <img src="https://img.shields.io/badge/%E2%9D%A4%EF%B8%8F-made_with_love-pink"> <img src="https://hits.sh/github.com/aels/redcat.svg" alt="visits">
@@ -8,9 +10,9 @@ Most pentest skills are pipelines: recon-> scan -> exploit -> report. If a step 
 
 It combines three parts:
 
-- **Brain — Black-cat methodology.** One-time authorization gate, an attack state machine with backward edges (`RECON <-> ENUMERATE <-> VALIDATE -> EXPLOIT -> POST-EXPLOIT -> REPORT`), an append-only case ledger, and a machine exit gate: you cannot write the final report until every confirmed finding has observation + reproduction + impact evidence (`verify --report`).
-- **Bookkeeping — deterministic routing and gates.** A router script picks the right technique file from your task text, an entry gate blocks all action until scope is locked, and a CI script proves the whole index is coherent.
-- **Content — a library of 1687 curated skills.** Collected from 112 upstream GitHub repos plus local RedCat skills, scored one by one, best-per-topic, duplicates removed. Covers the full kill chain: recon, web, AD, cloud, database, reversing, evasion, privesc, lateral movement, C2/exfil, wireless/IoT/hardware, web3, crypto, AI/LLM, exploit development, reporting.
+- **Brain - Black-cat methodology.** One-time authorization gate, an attack state machine with backward edges (`RECON <-> ENUMERATE <-> VALIDATE -> EXPLOIT -> POST-EXPLOIT -> REPORT`), an append-only case ledger, and a machine exit gate: you cannot write the final report until every confirmed finding has observation + reproduction + impact evidence (`verify --report`).
+- **Bookkeeping - deterministic routing and gates.** A router script picks the right technique file from your task text, an entry gate blocks all action until scope is locked, and a CI script proves the whole index is coherent.
+- **Content - a library of 1687 curated skills.** Collected from 112 upstream GitHub repos plus local RedCat skills, scored one by one, best-per-topic, duplicates removed. Covers the full kill chain: recon, web, AD, cloud, database, reversing, evasion, privesc, lateral movement, C2/exfil, wireless/IoT/hardware, web3, crypto, AI/LLM, exploit development, reporting.
 
 The library lives **outside** the skill folder on purpose: agents read one skill file only when the router names it. Nothing is auto-loaded into context.
 
